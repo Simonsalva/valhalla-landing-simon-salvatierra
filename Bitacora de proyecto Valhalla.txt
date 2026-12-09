@@ -1,89 +1,52 @@
-Bitacora de proyecto Valhalla
+# Valhalla · Landing Page
 
-1. Se realiza la carpeta y archivo correspondientes del proyecto, se crea el repositorio en GitHub para organizar todo el espacio de trabajo desde el primer commit.
+**Estudiante:** Simón Salvatierra Muñoz  
+**Cohorte:** 8 · **Clan:** Nakamoto  
+**Repositorio:** https://github.com/Simonsalva/valhalla-landing-simon-salvatierra-salvatierra  
+**Sitio publicado (GitHub Pages):** https://simonsalva.github.io/valhalla-landing-simon-salvatierra/
 
-2. Se crea una jerarquia de codigo debida para comenzar a trabajar:
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <head>
-  <body>
-  <header>
-  <main>
-  <h1>
-  <footer>
-  
-  Ademas de las fuentes por medio de fonts.googleapis.com, fonts.gstatics.com, tailwind con "script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18"></script>", y la href de su respectivo archivo de CSS.
-  
-Todo esto preparado previamente por medio de memorizacion.
-  
-3. Se realizan las href de todas las paginas incluyendo sus "aria-current="page"" para dejar todo aun mas organizado y no tener confusiones mas adelante.
+---
 
-4. Una vez lista la maquetacion del codigo base para comenzar a disenar, se prepara Gemini para hacer las consultas de diseno y poder tomar las mejores decisiones con el siguiente promt:
+## Bitácora del Proyecto Valhalla
 
-"Eres un asesor de diseno de paginas web en html, css usando Tailwind, voy a consultar contigo cuales serian las mejores decisiones para mi proyecto llamado "Valhalla" el cual para darte una idea tiene de lema "Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
-ayudamos a lanzar software confiable"".
+1. Se crean la carpeta y los archivos correspondientes del proyecto, y se configura el repositorio en GitHub para organizar todo el espacio de trabajo desde el primer commit.
 
+2. Se estructura una jerarquía de código adecuada para comenzar a trabajar:
+   - Estructura semántica base (`<!DOCTYPE html>`, `<html lang="es">`, `<head>`, `<body>`, `<header>`, `<main>`, `<h1>`, `<footer>`).
+   - Enlace de fuentes mediante `fonts.googleapis.com` y `fonts.gstatic.com`, carga de Tailwind CSS y referencia `href` a la hoja de estilos `css/styles.css`.
 
-5. Para evitar errores ortograficos y de typo le pido a Gemini para esta parte inicial correcciones para mantener el formato, revisiones y cambios sugeridos con el siguiente prompt "Bueno revisa mi codigo hasta ahora para ver la congruencia semantica", el cual sugiere cambiar las href por anclas internas y errores en los links escritas a mano.
+3. Se configuran las referencias `href` de todas las secciones incluyendo el atributo `aria-current="page"` para mantener la navegación organizada y evitar enlaces rotos.
 
-6. Empece a disenar el hero para lo que saque una captura de pantalla y la pase a Gemini para ver que diseno podria sugerir, el cual me sugirio cambiar el link de href fonts.googleapis.com para seguir las indicaciones de la prueba cambiandola por: <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">. Y sugiere cambios en el hero, solo se tomara de referencia lo sugerido puesto que la idea es hacer todo a mano y con decisiones propias de diseno, tambien sugiere cambios en el CSS el cual fue previamente llenado con las indicaciones de la prueba, para agilizar busque en google "disenos basicos CSS" para ir personalizando segun mis decisiones.
+4. Una vez lista la maquetación base, se consulta con Gemini sobre decisiones de diseño y arquitectura en HTML y CSS para el proyecto *Valhalla* (lema: *"Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable"*).
 
-7. Para cumplir con el diseno principal del hero opte por un form para que pueda ser llenado, y Gemini me sugirio una class que no conocia llamada "pill-form".
+5. Se realiza una revisión de congruencia semántica y formato del código inicial, reemplazando enlaces externos por anclas internas (`#home`, `#about`, `#services`, `#faq`, `#testimonials`, `#pricing`) y corrigiendo etiquetas abiertas.
 
-8. Tercera revision, Gemini me indica que no cerre varias llaves debidamente, y me ayuda a corregirlas, el hero ahora coincide con la imagen de referencia, voy con la segunda seccion.
+6. Se diseña el hero tomando como guía la referencia visual: se configura la fuente `Inter` (`400`, `500`, `600`, `700`), se aplican los tokens de color en CSS vanilla y se personalizan los estilos de forma manual.
 
-9. Una vez listo el html con el texto requerido en la prueba procedi a mirar la mejor manera de organizar la informacion para que se viera estetica. Para mejores decisiones de diseno consulte en google formas de hacer listas mas estilizadas, haciendolo a mano usando <ul> <li> para servicios y preguntas frecuentes, pero no me gustaron, y al no recordar como hacerlas listas desplegables consulte con Gemini con el siguiente prompt "Te quiero consultar sobre diseno, debido a que quiero secciones desplegables como las de preguntas frecuentes, pero no se si sea posible con <ul> y <li>", el cual me sugirio usar <details> y <summary>.
+7. Se implementa el formulario de suscripción en el hero utilizando el contenedor `.pill-form` (`border-radius: 999px`) con validación nativa en CSS.
 
-Quedaron listas las ref de volver arriba y al dar "conocer mas"te lleva a servicios,
+8. En una tercera revisión se corrigen llaves sin cerrar en la hoja de estilos, dejando el hero alineado con la referencia visual.
 
-10. Creando las listas tanto de "Nosotros" como de "Preguntas frecuentes", Gemini me sugirio grandes cambios para hacerlo mas estilizado, una solucion que honestamente no se me habria ocurrido, muestro un codigo de ejemplo: 
+9. Con el contenido oficial integrado, se estructuran las secciones *Cómo funciona* (`#services`) y *Preguntas frecuentes* (`#faq`), implementando acordeones desplegables sin JavaScript mediante `<details>` y `<summary>`, además de los enlaces internos de *"Conoce más"* y *"Volver arriba"*.
 
+10. A las 9:19 a. m. se completan las listas de servicios con íconos SVG integrados y textos descriptivos, cuidando la indentación y el cierre de cada bloque HTML.
 
-<li class="service-item">
-      <div class="service-icon" aria-hidden="true">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-          <circle cx="9" cy="7" r="4"></circle>
-          <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-        </svg>
-      </div>
-      <div>
-        <h3 class="service-item-title">Acompañamiento</h3>
-        <p class="service-item-text">
-          Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.
-        </p>
-      </div>
-    </li>
+11. A las 9:28 a. m. se añaden detalles visuales en CSS vanilla, como el resplandor sutil en la sección *Nosotros* mediante el pseudoelemento `.split-media::after`, y se realiza el commit correspondiente.
 
-Todo esto para un solo item de la lista, para optimizar tiempo siendo las 9:19 am, procedo a copiar y pegarlo, rezando porque no se rompa el codigo al acomodarlo yo mismo. 
+12. A las 9:44 a. m. se migra la integración de Tailwind a la versión v3 (`3.4.17`) por CDN con `preflight: false` para la sección `#pricing`, y se completan los testimonios oficiales (`#testimonials`) junto con el pie de página.
 
+---
 
-11. Siendo las 9:28 am Gemini me recomienda unos cambios para estilizar mas y anadir el resplando sutil de la imagen, con la siguiente seccion: 
+## Decisiones Técnicas
+* **HTML5 Semántico:** Se emplearon `<header>`, `<nav>`, `<main>`, `<section>`, `<article>` y `<footer>` en lugar de contenedores genéricos `<div>` para mejorar la accesibilidad, el SEO y la lectura del código.
+* **Layout con Flexbox y CSS Grid:** Se usó Flexbox para alineaciones unidimensionales (barra de navegación, formularios tipo píldora y listas verticales) y CSS Grid para estructuras bidimensionales (secciones divididas de dos columnas y cuadrícula de testimonios).
+* **Interactividad sin JavaScript:** El menú móvil se resolvió con `flex-wrap`, el desplazamiento con `scroll-behavior: smooth`, las preguntas frecuentes con `<details>`/`<summary>`, la validación de correos con `:invalid` y la navegación de testimonios con anclas `#testimonial-1`, `#testimonial-2` y `#testimonial-3`.
 
-.split-media {
-  position: relative;
-}
+## Plus Realizados
+* **Plus A (Tailwind CSS v3):** Implementado en la sección `#pricing` mediante CDN fijo (`3.4.17`), desactivando `preflight` en `tailwind.config` para no sobrescribir los estilos de `css/styles.css`.
+* **Plus B (Uso responsable de IA):** Documentado en el archivo `PROMPTS.md`.
 
-.split-media::after {
-  content: "";
-  position: absolute;
-  right: -2rem;
-  bottom: -2rem;
-  width: 240px;
-  height: 240px;
-  background: radial-gradient(circle, rgba(214, 249, 138, 0.14) 0%, transparent 70%);
-  pointer-events: none;
-  z-index: -1;
-}
-
-Procedo a hacer commit debido a que se acaba el tiempo.
-
-
-
-
-
-
-
+## Capturas y Validación
+* Vista móvil (`375px`): *(Adjuntar captura en `assets/img/`)*
+* Vista escritorio (`1440px`): *(Adjuntar captura en `assets/img/`)*
+* Validación W3C: *(Adjuntar captura en `assets/img/`)*
