@@ -1,0 +1,89 @@
+Bitacora de proyecto Valhalla
+
+1. Se realiza la carpeta y archivo correspondientes del proyecto, se crea el repositorio en GitHub para organizar todo el espacio de trabajo desde el primer commit.
+
+2. Se crea una jerarquia de codigo debida para comenzar a trabajar:
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <head>
+  <body>
+  <header>
+  <main>
+  <h1>
+  <footer>
+  
+  Ademas de las fuentes por medio de fonts.googleapis.com, fonts.gstatics.com, tailwind con "script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18"></script>", y la href de su respectivo archivo de CSS.
+  
+Todo esto preparado previamente por medio de memorizacion.
+  
+3. Se realizan las href de todas las paginas incluyendo sus "aria-current="page"" para dejar todo aun mas organizado y no tener confusiones mas adelante.
+
+4. Una vez lista la maquetacion del codigo base para comenzar a disenar, se prepara Gemini para hacer las consultas de diseno y poder tomar las mejores decisiones con el siguiente promt:
+
+"Eres un asesor de diseno de paginas web en html, css usando Tailwind, voy a consultar contigo cuales serian las mejores decisiones para mi proyecto llamado "Valhalla" el cual para darte una idea tiene de lema "Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+ayudamos a lanzar software confiable"".
+
+
+5. Para evitar errores ortograficos y de typo le pido a Gemini para esta parte inicial correcciones para mantener el formato, revisiones y cambios sugeridos con el siguiente prompt "Bueno revisa mi codigo hasta ahora para ver la congruencia semantica", el cual sugiere cambiar las href por anclas internas y errores en los links escritas a mano.
+
+6. Empece a disenar el hero para lo que saque una captura de pantalla y la pase a Gemini para ver que diseno podria sugerir, el cual me sugirio cambiar el link de href fonts.googleapis.com para seguir las indicaciones de la prueba cambiandola por: <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">. Y sugiere cambios en el hero, solo se tomara de referencia lo sugerido puesto que la idea es hacer todo a mano y con decisiones propias de diseno, tambien sugiere cambios en el CSS el cual fue previamente llenado con las indicaciones de la prueba, para agilizar busque en google "disenos basicos CSS" para ir personalizando segun mis decisiones.
+
+7. Para cumplir con el diseno principal del hero opte por un form para que pueda ser llenado, y Gemini me sugirio una class que no conocia llamada "pill-form".
+
+8. Tercera revision, Gemini me indica que no cerre varias llaves debidamente, y me ayuda a corregirlas, el hero ahora coincide con la imagen de referencia, voy con la segunda seccion.
+
+9. Una vez listo el html con el texto requerido en la prueba procedi a mirar la mejor manera de organizar la informacion para que se viera estetica. Para mejores decisiones de diseno consulte en google formas de hacer listas mas estilizadas, haciendolo a mano usando <ul> <li> para servicios y preguntas frecuentes, pero no me gustaron, y al no recordar como hacerlas listas desplegables consulte con Gemini con el siguiente prompt "Te quiero consultar sobre diseno, debido a que quiero secciones desplegables como las de preguntas frecuentes, pero no se si sea posible con <ul> y <li>", el cual me sugirio usar <details> y <summary>.
+
+Quedaron listas las ref de volver arriba y al dar "conocer mas"te lleva a servicios,
+
+10. Creando las listas tanto de "Nosotros" como de "Preguntas frecuentes", Gemini me sugirio grandes cambios para hacerlo mas estilizado, una solucion que honestamente no se me habria ocurrido, muestro un codigo de ejemplo: 
+
+
+<li class="service-item">
+      <div class="service-icon" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+      </div>
+      <div>
+        <h3 class="service-item-title">Acompañamiento</h3>
+        <p class="service-item-text">
+          Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.
+        </p>
+      </div>
+    </li>
+
+Todo esto para un solo item de la lista, para optimizar tiempo siendo las 9:19 am, procedo a copiar y pegarlo, rezando porque no se rompa el codigo al acomodarlo yo mismo. 
+
+
+11. Siendo las 9:28 am Gemini me recomienda unos cambios para estilizar mas y anadir el resplando sutil de la imagen, con la siguiente seccion: 
+
+.split-media {
+  position: relative;
+}
+
+.split-media::after {
+  content: "";
+  position: absolute;
+  right: -2rem;
+  bottom: -2rem;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgba(214, 249, 138, 0.14) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+Procedo a hacer commit debido a que se acaba el tiempo.
+
+
+
+
+
+
+
