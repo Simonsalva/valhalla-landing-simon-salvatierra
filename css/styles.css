@@ -1,0 +1,173 @@
+/* 1. TOKENS OFICIALES DEL PROYECTO */
+:root {
+  --color-bg: #0D121C;
+  --color-surface: #1C2333;
+  --color-footer: #1E293B;
+  --color-accent: #D6F98A;
+  --color-text: #FFFFFF;
+  --color-muted: #8A93A6;
+  --color-on-accent: #0D121C;
+  --color-error: #FF6B6B;
+
+  --radius-pill: 999px;
+  --radius-card: 24px;
+  --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* 2. RESET Y BASE */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.6;
+  /* Resplandor lima superior izquierdo + patrón sutil de líneas diagonales */
+  background-color: var(--color-bg);
+  background-image: 
+    radial-gradient(circle at 12% 18%, rgba(214, 249, 138, 0.14) 0%, transparent 45%),
+    repeating-linear-gradient(
+      65deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 64px
+    );
+}
+
+/* 3. ENCABEZADO (#home) */
+.site-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.75rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--color-accent);
+  letter-spacing: -0.02em;
+}
+
+.main-nav {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  color: var(--color-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+  color: var(--color-accent);
+}
+
+/* 4. HERO SECTION */
+.hero {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 6rem 1.5rem 7rem;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5.5vw, 4.25rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+}
+
+.hero-title-highlight {
+  display: block;
+  background: linear-gradient(90deg, var(--color-accent) 0%, #FFFFFF 85%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  color: var(--color-muted);
+  font-size: 1.05rem;
+  max-width: 620px;
+  margin: 0 auto 2.75rem;
+  font-weight: 400;
+}
+
+/* 5. FORMULARIO PÍLDORA (Cero JS) */
+.pill-form {
+  display: flex;
+  align-items: center;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 0.35rem 0.35rem 0.35rem 1.25rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(214, 249, 138, 0.35);
+  background-color: rgba(13, 18, 28, 0.7);
+  transition: border-color 0.2s ease;
+}
+
+.pill-form:focus-within {
+  border-color: var(--color-accent);
+}
+
+/* Cambio a --color-error cuando el correo es inválido */
+.pill-form:has(input:not(:placeholder-shown):invalid) {
+  border-color: var(--color-error);
+}
+
+.pill-form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--color-text);
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  min-width: 0;
+}
+
+.pill-form input::placeholder {
+  color: var(--color-muted);
+}
+
+.pill-form input:not(:placeholder-shown):invalid {
+  color: var(--color-error);
+}
+
+.pill-form button {
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  font-family: var(--font-main);
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: var(--radius-pill);
+  padding: 0.75rem 1.75rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.pill-form button:hover {
+  opacity: 0.9;
+}
